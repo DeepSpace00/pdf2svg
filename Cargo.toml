@@ -1,0 +1,13 @@
+[package]
+name = "pdf2svg"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Convert PDF pages to SVG"
+license = "MIT"
+repository = "https://github.com/DeepSpace00/pdf2svg"
+readme = "README.md"
+
+[dependencies]
+hayro-svg = { version = "0.9", features = ["embed-fonts"] }
+hayro-interpret = "0.9"
